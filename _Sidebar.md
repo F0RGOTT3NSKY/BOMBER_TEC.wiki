@@ -21,5 +21,5 @@
 * [Descripción de Algoritmos Desarrollados]()
 ### Problemas encontrados:
 * [Lista de Errores]()
-### Acerca de GOT:
+### Acerca de:
 * [About]()
