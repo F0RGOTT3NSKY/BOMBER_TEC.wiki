@@ -4,7 +4,7 @@
 ### Documentación Importante:
 * [Anexos]()
 * [Documentación Interna]()
-### Descripción de GOT:
+### Descripción de BomberTEC:
 * [Descripción del Proyecto]()
 ### Planificación y administración del proyecto:
 * [Lista de Features]()
@@ -21,5 +21,5 @@
 * [Descripción de Algoritmos Desarrollados]()
 ### Problemas encontrados:
 * [Lista de Errores]()
-### Acerca de:
+### Acerca de BomberTEC:
 * [About]()
