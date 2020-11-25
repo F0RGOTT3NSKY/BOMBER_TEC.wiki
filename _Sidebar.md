@@ -7,7 +7,7 @@
 ### Descripción de BomberTEC:
 * [Descripción del Proyecto](https://github.com/F0RGOTT3NSKY/Proyecto_II_BomberTEC/wiki/Descripción-del-Proyecto)
 ### Planificación y administración del proyecto:
-* [Lista de Features]()
+* [Lista de Features](https://github.com/F0RGOTT3NSKY/Proyecto_II_BomberTEC/wiki/Lista-de-Features)
 * [Historias de Usuario](https://github.com/F0RGOTT3NSKY/Proyecto_II_BomberTEC/wiki/Historias-de-usuario)
 * [Criticalidad]()
 * [Plan de Iteraciones]()
