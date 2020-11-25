@@ -5,7 +5,7 @@
 * [Anexos]()
 * [Documentación Interna]()
 ### Descripción de BomberTEC:
-* [Descripción del Proyecto]()
+* [Descripción del Proyecto](https://github.com/F0RGOTT3NSKY/Proyecto_II_BomberTEC/wiki/Descripción-del-Proyecto)
 ### Planificación y administración del proyecto:
 * [Lista de Features]()
 * [Historias de Usuario]()
