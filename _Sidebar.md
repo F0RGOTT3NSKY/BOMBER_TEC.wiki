@@ -17,7 +17,7 @@
 * [Diagramas de Clases](https://github.com/F0RGOTT3NSKY/Proyecto_II_BomberTEC/wiki/Diagrama-de-Clases)
 * [Diagramas de Arquitectura]()
 ### Estructuras | Algoritmos desarrollados:
-* [Descripción de Estructuras de Datos Desarrollados]()
+* [Descripción de Estructuras de Datos Desarrollados](https://github.com/F0RGOTT3NSKY/Proyecto_II_BomberTEC/wiki/Descripcion-de-Estructuras-Desarrolladas)
 * [Descripción de Algoritmos Desarrollados]()
 ### Problemas encontrados:
 * [Lista de Errores]()
