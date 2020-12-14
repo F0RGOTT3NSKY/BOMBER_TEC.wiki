@@ -14,7 +14,7 @@
 * [Descomposición en Tareas]()
 * [Asignación de Tareas]()
 ### Diagramas Desarrolados:
-* [Diagramas de Clases]()
+* [Diagramas de Clases](https://github.com/F0RGOTT3NSKY/Proyecto_II_BomberTEC/wiki/Diagrama-de-Clases)
 * [Diagramas de Arquitectura]()
 ### Estructuras | Algoritmos desarrollados:
 * [Descripción de Estructuras de Datos Desarrollados]()
