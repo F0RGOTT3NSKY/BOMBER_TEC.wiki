@@ -10,7 +10,7 @@
 * [Lista de Features](https://github.com/F0RGOTT3NSKY/Proyecto_II_BomberTEC/wiki/Lista-de-Features)
 * [Historias de Usuario](https://github.com/F0RGOTT3NSKY/Proyecto_II_BomberTEC/wiki/Historias-de-usuario)
 * [Criticalidad]()
-* [Plan de Iteraciones]()
+* [Plan de Iteraciones](https://github.com/F0RGOTT3NSKY/Proyecto_II_BomberTEC/wiki/Plan-de-Iteraciones)
 * [Descomposición en Tareas]()
 * [Asignación de Tareas]()
 ### Diagramas Desarrolados:
