@@ -4,7 +4,7 @@ El juego consiste en un laberinto en el que se encuentran varios personajes incl
 
 El propósito del juego es la implementación de algoritmos tales como:
 * Algoritmos genéticos
-* Algoritmo de Pathfinding A^
+* Algoritmo de Pathfinding A*
 * Algorimto de Backtracking
 
 Además, modelar la solución utilizando diagramas UML.
