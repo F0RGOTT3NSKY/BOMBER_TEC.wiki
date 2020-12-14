@@ -11,8 +11,8 @@
 * [Historias de Usuario](https://github.com/F0RGOTT3NSKY/Proyecto_II_BomberTEC/wiki/Historias-de-usuario)
 * [Criticalidad]()
 * [Plan de Iteraciones](https://github.com/F0RGOTT3NSKY/Proyecto_II_BomberTEC/wiki/Plan-de-Iteraciones)
-* [Descomposición en Tareas]()
-* [Asignación de Tareas]()
+* [Descomposición en Tareas](https://github.com/F0RGOTT3NSKY/Proyecto_II_BomberTEC/wiki/Plan-de-Iteraciones)
+* [Asignación de Tareas](https://github.com/F0RGOTT3NSKY/Proyecto_II_BomberTEC/wiki/Plan-de-Iteraciones)
 ### Diagramas Desarrolados:
 * [Diagramas de Clases](https://github.com/F0RGOTT3NSKY/Proyecto_II_BomberTEC/wiki/Diagrama-de-Clases)
 * [Diagramas de Arquitectura]()
