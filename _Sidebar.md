@@ -18,7 +18,7 @@
 * [Diagramas de Arquitectura]()
 ### Estructuras | Algoritmos desarrollados:
 * [Descripción de Estructuras de Datos Desarrollados](https://github.com/F0RGOTT3NSKY/Proyecto_II_BomberTEC/wiki/Descripcion-de-Estructuras-Desarrolladas)
-* [Descripción de Algoritmos Desarrollados]()
+* [Descripción de Algoritmos Desarrollados](https://github.com/F0RGOTT3NSKY/Proyecto_II_BomberTEC/wiki/Descripcion-de-Algoritmos-Utilizados)
 ### Problemas encontrados:
 * [Lista de Errores]()
 ### Acerca de BomberTEC:
