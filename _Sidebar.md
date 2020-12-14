@@ -3,7 +3,7 @@
 * [Home](https://github.com/F0RGOTT3NSKY/Proyecto_II_BomberTEC/wiki)
 ### Documentación Importante:
 * [Anexos]()
-* [Documentación Interna](https://f0rgott3nsky.github.io/PROYECTO-III-GOT/html/index.html)
+* [Documentación Interna](https://f0rgott3nsky.github.io/Proyecto_II_BomberTEC/html/index.html)
 ### Descripción de BomberTEC:
 * [Descripción del Proyecto](https://github.com/F0RGOTT3NSKY/Proyecto_II_BomberTEC/wiki/Descripción-del-Proyecto)
 ### Planificación y administración del proyecto:
