@@ -1,6 +1,6 @@
 ## Proyecto 2:
 ### Página de Inicio:
-* [Home]()
+* [Home](https://github.com/F0RGOTT3NSKY/Proyecto_II_BomberTEC/wiki)
 ### Documentación Importante:
 * [Anexos]()
 * [Documentación Interna]()
