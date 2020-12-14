@@ -1,0 +1,1 @@
+![Plan de Iteraciones](https://github.com/F0RGOTT3NSKY/Proyecto_II_BomberTEC/blob/main/Documents/PlanDeIteraciones.png)
