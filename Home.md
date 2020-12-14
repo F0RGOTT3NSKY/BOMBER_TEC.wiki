@@ -1,1 +1,2 @@
-Welcome to the Proyecto_II_BomberTEC wiki!
+Bienvenido a la Wiki oficial del Proyecto_II_BomberTEC
+
