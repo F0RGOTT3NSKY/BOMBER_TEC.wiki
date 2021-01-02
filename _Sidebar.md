@@ -18,6 +18,6 @@
 * [Descripción de Estructuras de Datos Desarrollados](https://github.com/F0RGOTT3NSKY/BOMBER_TEC/wiki/Descripcion-de-Estructuras-Desarrolladas)
 * [Descripción de Algoritmos Desarrollados](https://github.com/F0RGOTT3NSKY/BOMBER_TEC/wiki/Descripcion-de-Algoritmos-Utilizados)
 ### Problemas encontrados:
-* [Lista de Errores]()
+* [Lista de Errores](https://github.com/F0RGOTT3NSKY/BOMBER_TEC/wiki/Lista-de-Errores)
 ### Acerca de BomberTEC:
 * [About]()
