@@ -1,1 +1,1 @@
-![Diagrama de Clases BomberTEC](https://github.com/F0RGOTT3NSKY/Proyecto_II_BomberTEC/blob/main/BomberTEC.png)
+![Diagrama de Clases BomberTEC](https://github.com/F0RGOTT3NSKY/BOMBER_TEC/blob/main/Documents/Diagrama_Clases.png)
