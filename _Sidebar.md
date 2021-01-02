@@ -14,7 +14,6 @@
 * [Asignación de Tareas](https://github.com/F0RGOTT3NSKY/BOMBER_TEC/wiki/Plan-de-Iteraciones)
 ### Diagramas Desarrolados:
 * [Diagramas de Clases](https://github.com/F0RGOTT3NSKY/BOMBER_TEC/wiki/Diagrama-de-Clases)
-* [Diagramas de Arquitectura]()
 ### Estructuras | Algoritmos desarrollados:
 * [Descripción de Estructuras de Datos Desarrollados](https://github.com/F0RGOTT3NSKY/BOMBER_TEC/wiki/Descripcion-de-Estructuras-Desarrolladas)
 * [Descripción de Algoritmos Desarrollados](https://github.com/F0RGOTT3NSKY/BOMBER_TEC/wiki/Descripcion-de-Algoritmos-Utilizados)
