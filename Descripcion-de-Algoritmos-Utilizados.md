@@ -11,7 +11,7 @@ Este algomritmo se divide en tres partes
 * Actualiza la matriz con espacios en blanco en donde los personajes van a aparecer
 * Renderiza en bloques tridimensionales con ayuda del motor gráfico de Unity
 
-## Algoritmo de Pathfinding
+## Algoritmo de Pathfinding A*
 Es parte escencial de la inteligencia artificial de los enemigos
 Este algoritmo se encarga de seleccionar el punto más cercano en donde se encuentra un personaje enemigo para poder realizar un ataque.
 Tambien es el encargado encontrar la ruta más corta a una zona segura para no ser alcanzado por las bombas enemigas.
