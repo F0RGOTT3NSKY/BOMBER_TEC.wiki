@@ -12,3 +12,9 @@ El juego está inspirado en la franquicia de Bomberman.
 * El juego posee esta conformado por dos escenas, menu y game.
 * La escena de menu es en donde realizamos las configuraciones iniciales del juego. Esta posee un boton de inicio el cual carga todas las preferencias a la escena de game y seis botones para aumentar y disminuir el número de jugadores, enemigos y dimensiones del mapa
 * La escena de game posee un mapa generado aleatoriamente con tres tipos de bloques: destruibles, fijos y suelo. A los costados del mapa entontramos unas barras que señalan las características brindadas por el genoma.
+
+## Controles
+### Jugador 1: UP: W   LEFT: A   DOWN: S   RIGHT: D   BOMB: SPACE 
+### Jugador 2: UP: UpArrow   LEFT: LeftArrow   DOWN: DownArrow   RIGHT: RightArrow   BOMB: Return
+### Jugador 3: UP: T   LEFT: F   DOWN: G   RIGHT: H   BOMB: Y
+### Jugador 4: UP: I   LEFT: J   DOWN: K   RIGHT: L   BOMB: O
