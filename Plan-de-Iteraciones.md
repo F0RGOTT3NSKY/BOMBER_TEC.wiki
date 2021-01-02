@@ -1,1 +1,2 @@
-![Plan de Iteraciones](https://github.com/F0RGOTT3NSKY/Proyecto_II_BomberTEC/blob/main/Documents/PlanDeIteraciones.png)
+![Plan de Iteraciones](https://github.com/F0RGOTT3NSKY/BOMBER_TEC/blob/main/Documents/PlanDeIteraciones1.jpg)
+![Plan de Iteraciones](https://github.com/F0RGOTT3NSKY/BOMBER_TEC/blob/main/Documents/PlanDeIteraciones2.jpg)
