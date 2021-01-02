@@ -2,7 +2,6 @@
 ### Página de Inicio:
 * [Home](https://github.com/F0RGOTT3NSKY/BOMBER_TEC/wiki)
 ### Documentación Importante:
-* [Anexos]()
 * [Documentación Interna](https://f0rgott3nsky.github.io/BOMBER_TEC/html/index.html)
 ### Descripción de BomberTEC:
 * [Descripción del Proyecto](https://github.com/F0RGOTT3NSKY/BOMBER_TEC/wiki/Descripci%C3%B3n-del-Proyecto)
