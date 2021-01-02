@@ -16,7 +16,7 @@ Es parte escencial de la inteligencia artificial de los enemigos
 Este algoritmo se encarga de seleccionar el punto más cercano en donde se encuentra un personaje enemigo para poder realizar un ataque.
 Tambien es el encargado encontrar la ruta más corta a una zona segura para no ser alcanzado por las bombas enemigas.
 
-## Algorimto Genético
+## Algoritmo Genético
 El algoritmo genético permite asignar un genoma de habilidades a los personajes enemigos que controla la computadora.
 Primero empieza con una población aleatoria con cierto número de genes tales como velocidad, numero de vidas, cantidad de bombas etc
 Estos genes pasa por un proceso de evaluación en donde se toman los mejores genes para realizar un proceso de combinación
